@@ -1,3 +1,5 @@
+> Prototype reference: deployment and runtime claims in this older design note are not verified service guarantees. See the root README for the current packaging/import limits; example metrics are not production measurements.
+
 # Deployment Guide
 
 ## Overview
@@ -39,8 +41,8 @@ This guide provides comprehensive instructions for deploying the AI Agent Exampl
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/username/ai-agent-examples.git
-cd ai-agent-examples
+git clone https://github.com/anudeepadi/agent-workflow-examples.git
+cd agent-workflow-examples
 ```
 
 ### 2. Configure Environment

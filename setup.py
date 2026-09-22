@@ -11,15 +11,13 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 setup(
     name="ai-agent-examples",
     version="1.0.0",
-    author="AI Agent Examples Team",
-    author_email="contact@ai-agent-examples.com",
-    description="Production-ready AI agent systems for enterprise deployment",
+    description="Prototype examples for asynchronous agent workflows and provider integration",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/username/ai-agent-examples",
+    url="https://github.com/anudeepadi/agent-workflow-examples",
     packages=find_packages(),
     classifiers=[
-        "Development Status :: 5 - Production/Stable",
+        "Development Status :: 3 - Alpha",
         "Intended Audience :: Developers",
         "Intended Audience :: Science/Research",
         "License :: OSI Approved :: MIT License",

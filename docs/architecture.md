@@ -1,8 +1,10 @@
+> Prototype reference: deployment and runtime claims in this older design note are not verified service guarantees. See the root README for the current packaging/import limits; example metrics are not production measurements.
+
 # Architecture Overview
 
 ## System Architecture
 
-The AI Agent Examples system is designed as a modular, production-ready platform for enterprise AI agent deployment. The architecture follows microservices principles with clear separation of concerns and high scalability.
+The AI Agent Examples system is designed as a modular, experimental platform for enterprise AI agent deployment. The architecture follows microservices principles with clear separation of concerns and high scalability.
 
 ## Core Components
 

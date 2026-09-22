@@ -1,3 +1,5 @@
+> Prototype reference: deployment and runtime claims in this older design note are not verified service guarantees. See the root README for the current packaging/import limits; example metrics are not production measurements.
+
 # API Reference
 
 ## Overview
